@@ -1,0 +1,206 @@
+{
+  "metadata": {
+    "mode": "pickle_pipe",
+    "python": "3.12.12 (main, Oct 10 2025, 12:42:57)  [GCC UCRT 15.2.0 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "machine": "AMD64",
+    "logical_cpus": 12,
+    "start_method": "spawn",
+    "pickle_default_protocol": 4,
+    "gc_enabled": true,
+    "options": {
+      "targets": 10,
+      "seconds": 30.0,
+      "warmup": 5.0,
+      "repeats": 1,
+      "producer_hz": 20,
+      "scenario": "multi",
+      "protocol": 4,
+      "slow_consumer": "none",
+      "slow_ms": 0,
+      "output": "results\\c0_10_r1.json"
+    },
+    "sample_pickle_bytes": 5309,
+    "profiles": [
+      [
+        "ataserver",
+        100.0,
+        2
+      ],
+      [
+        "cv",
+        20.0,
+        4
+      ],
+      [
+        "hsa",
+        20.0,
+        1
+      ]
+    ]
+  },
+  "runs": [
+    {
+      "workers": [
+        {
+          "role": "ataserver",
+          "cpu_seconds": 0.015625,
+          "ticks": 3000,
+          "empty_ticks": 0,
+          "repeated_version_ticks": 2400,
+          "new_versions_observed": 600,
+          "missed_slots": 0,
+          "manager_full_reads": 0,
+          "pipe_packets_received": 600,
+          "data_age_ms": {
+            "count": 3000,
+            "mean": 29.722879133332754,
+            "p50": 29.847200000403973,
+            "p95": 50.15149999962887,
+            "p99": 50.482499999816355,
+            "max": 53.20359999950597
+          },
+          "first_observation_delay_ms": {
+            "count": 600,
+            "mean": 9.73043483334095,
+            "p50": 9.817999999540916,
+            "p95": 10.43500000014319,
+            "p99": 10.876299999836192,
+            "max": 12.72289999997156
+          },
+          "read_cost_ms": {
+            "count": 3000,
+            "mean": 0.01239666665757492,
+            "p50": 0.009099999260797631,
+            "p95": 0.018199999431089964,
+            "p99": 0.09339999996882398,
+            "max": 1.597800000126881
+          },
+          "scheduling_lateness_ms": {
+            "count": 3000,
+            "mean": 0.49595956363797694,
+            "p50": 0.4658995976569713,
+            "p95": 0.9040994200404384,
+            "p99": 1.349799426861864,
+            "max": 7.9843998018986895
+          },
+          "checksum": 365624.61999999994
+        },
+        {
+          "role": "cv",
+          "cpu_seconds": 0.03125,
+          "ticks": 600,
+          "empty_ticks": 0,
+          "repeated_version_ticks": 2,
+          "new_versions_observed": 598,
+          "missed_slots": 0,
+          "manager_full_reads": 0,
+          "pipe_packets_received": 600,
+          "data_age_ms": {
+            "count": 600,
+            "mean": 49.654260000018745,
+            "p50": 49.89170000044396,
+            "p95": 50.50519999986136,
+            "p99": 51.03400000007241,
+            "max": 53.233499999805645
+          },
+          "first_observation_delay_ms": {
+            "count": 598,
+            "mean": 49.65357759199249,
+            "p50": 49.89170000044396,
+            "p95": 50.514900000052876,
+            "p99": 51.05130000083591,
+            "max": 53.233499999805645
+          },
+          "read_cost_ms": {
+            "count": 600,
+            "mean": 0.014195000018541274,
+            "p50": 0.00889999955688836,
+            "p95": 0.01900000006571645,
+            "p99": 0.18209999961982248,
+            "max": 0.4092999997737934
+          },
+          "scheduling_lateness_ms": {
+            "count": 600,
+            "mean": 0.543323260753823,
+            "p50": 0.5177998782528448,
+            "p95": 1.0252999027215992,
+            "p99": 1.677199920777639,
+            "max": 3.6190998907841276
+          },
+          "checksum": 73038.55
+        },
+        {
+          "role": "hsa",
+          "cpu_seconds": 0.0,
+          "ticks": 600,
+          "empty_ticks": 0,
+          "repeated_version_ticks": 5,
+          "new_versions_observed": 595,
+          "missed_slots": 0,
+          "manager_full_reads": 0,
+          "pipe_packets_received": 600,
+          "data_age_ms": {
+            "count": 600,
+            "mean": 49.42012466666862,
+            "p50": 49.88309999953344,
+            "p95": 50.51839999941876,
+            "p99": 50.90360000031069,
+            "max": 53.3728999998857
+          },
+          "first_observation_delay_ms": {
+            "count": 595,
+            "mean": 49.41536268907694,
+            "p50": 49.88309999953344,
+            "p95": 50.51839999941876,
+            "p99": 51.14340000000084,
+            "max": 53.3728999998857
+          },
+          "read_cost_ms": {
+            "count": 600,
+            "mean": 0.013466499999594816,
+            "p50": 0.008400000297115184,
+            "p95": 0.0227999998969608,
+            "p99": 0.15689999963797163,
+            "max": 0.4943999992974568
+          },
+          "scheduling_lateness_ms": {
+            "count": 600,
+            "mean": 0.5594775940880936,
+            "p50": 0.5182998938835226,
+            "p95": 1.1055998875235673,
+            "p99": 1.6683998892403906,
+            "max": 3.7586998905680957
+          },
+          "checksum": 73038.6
+        },
+        {
+          "role": "producer",
+          "cpu_seconds": 0.015625,
+          "updates": 600,
+          "missed_slots": 0,
+          "publish_cost_ms": {
+            "count": 600,
+            "mean": 0.3299040000183595,
+            "p50": 0.25489999916317174,
+            "p95": 0.8404999998674612,
+            "p99": 1.185599999189435,
+            "max": 1.6241000002992223
+          },
+          "scheduling_lateness_ms": {
+            "count": 600,
+            "mean": 0.5712449274384804,
+            "p50": 0.5450999342428986,
+            "p95": 1.0525999714445788,
+            "p99": 1.6179999211090035,
+            "max": 3.5459998907754198
+          },
+          "pipe_payload_bytes": 9557532
+        }
+      ],
+      "manager_cpu_seconds": 0.0,
+      "total_cpu_seconds": 0.0625,
+      "cpu_percent_one_core": 0.20833333333333334
+    }
+  ]
+}

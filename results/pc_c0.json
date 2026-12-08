@@ -1,0 +1,206 @@
+{
+  "metadata": {
+    "mode": "pickle_pipe",
+    "python": "3.12.12 (main, Oct 10 2025, 12:42:57)  [GCC UCRT 15.2.0 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "machine": "AMD64",
+    "logical_cpus": 12,
+    "start_method": "spawn",
+    "pickle_default_protocol": 4,
+    "gc_enabled": true,
+    "options": {
+      "targets": 1,
+      "seconds": 2.0,
+      "warmup": 1.0,
+      "repeats": 1,
+      "producer_hz": 20,
+      "scenario": "multi",
+      "protocol": 4,
+      "slow_consumer": "none",
+      "slow_ms": 0,
+      "output": "results\\pc_c0.json"
+    },
+    "sample_pickle_bytes": 637,
+    "profiles": [
+      [
+        "ataserver",
+        100.0,
+        2
+      ],
+      [
+        "cv",
+        20.0,
+        4
+      ],
+      [
+        "hsa",
+        20.0,
+        1
+      ]
+    ]
+  },
+  "runs": [
+    {
+      "workers": [
+        {
+          "role": "ataserver",
+          "cpu_seconds": 0.0,
+          "ticks": 200,
+          "empty_ticks": 0,
+          "repeated_version_ticks": 160,
+          "new_versions_observed": 40,
+          "missed_slots": 0,
+          "manager_full_reads": 0,
+          "pipe_packets_received": 40,
+          "data_age_ms": {
+            "count": 200,
+            "mean": 29.732248999994226,
+            "p50": 29.874099999688042,
+            "p95": 50.134399999478774,
+            "p99": 50.35429999952612,
+            "max": 50.67760000019916
+          },
+          "first_observation_delay_ms": {
+            "count": 40,
+            "mean": 9.69838250000521,
+            "p50": 9.937400000126217,
+            "p95": 10.355100000197126,
+            "p99": 10.524899999836634,
+            "max": 10.524899999836634
+          },
+          "read_cost_ms": {
+            "count": 200,
+            "mean": 0.009342500006823684,
+            "p50": 0.008999999408842996,
+            "p95": 0.015699999494245276,
+            "p99": 0.019600000086938962,
+            "max": 0.035400000342633575
+          },
+          "scheduling_lateness_ms": {
+            "count": 200,
+            "mean": 0.5224019565139315,
+            "p50": 0.4857999629166443,
+            "p95": 0.8047999554037233,
+            "p99": 1.5190999693004414,
+            "max": 5.317699937222642
+          },
+          "checksum": 30286.93000000001
+        },
+        {
+          "role": "cv",
+          "cpu_seconds": 0.0,
+          "ticks": 40,
+          "empty_ticks": 0,
+          "repeated_version_ticks": 0,
+          "new_versions_observed": 40,
+          "missed_slots": 0,
+          "manager_full_reads": 0,
+          "pipe_packets_received": 40,
+          "data_age_ms": {
+            "count": 40,
+            "mean": 49.97126749999552,
+            "p50": 50.001299999166804,
+            "p95": 50.36180000024615,
+            "p99": 50.677499999437714,
+            "max": 50.677499999437714
+          },
+          "first_observation_delay_ms": {
+            "count": 40,
+            "mean": 49.97126749999552,
+            "p50": 50.001299999166804,
+            "p95": 50.36180000024615,
+            "p99": 50.677499999437714,
+            "max": 50.677499999437714
+          },
+          "read_cost_ms": {
+            "count": 40,
+            "mean": 0.009599999953024962,
+            "p50": 0.009000000318337698,
+            "p95": 0.015499999790336005,
+            "p99": 0.019300000531075057,
+            "max": 0.019300000531075057
+          },
+          "scheduling_lateness_ms": {
+            "count": 40,
+            "mean": 0.5175474928591939,
+            "p50": 0.534999990122742,
+            "p95": 0.7223999900816125,
+            "p99": 1.5191999946182477,
+            "max": 1.5191999946182477
+          },
+          "checksum": 5976.13
+        },
+        {
+          "role": "hsa",
+          "cpu_seconds": 0.0,
+          "ticks": 40,
+          "empty_ticks": 0,
+          "repeated_version_ticks": 1,
+          "new_versions_observed": 39,
+          "missed_slots": 0,
+          "manager_full_reads": 0,
+          "pipe_packets_received": 40,
+          "data_age_ms": {
+            "count": 40,
+            "mean": 48.73886499995024,
+            "p50": 49.960700000156066,
+            "p95": 50.304899999900954,
+            "p99": 50.677499999437714,
+            "max": 50.677499999437714
+          },
+          "first_observation_delay_ms": {
+            "count": 39,
+            "mean": 48.699184615333465,
+            "p50": 49.960700000156066,
+            "p95": 50.32290000053763,
+            "p99": 50.677499999437714,
+            "max": 50.677499999437714
+          },
+          "read_cost_ms": {
+            "count": 40,
+            "mean": 0.009549999936098175,
+            "p50": 0.00869999985297909,
+            "p95": 0.017899999875226058,
+            "p99": 0.021800000467919745,
+            "max": 0.021800000467919745
+          },
+          "scheduling_lateness_ms": {
+            "count": 40,
+            "mean": 0.5301574928353148,
+            "p50": 0.5267999913485255,
+            "p95": 0.7624999907420715,
+            "p99": 1.519099994766293,
+            "max": 1.519099994766293
+          },
+          "checksum": 5976.120000000001
+        },
+        {
+          "role": "producer",
+          "cpu_seconds": 0.0,
+          "updates": 40,
+          "missed_slots": 0,
+          "publish_cost_ms": {
+            "count": 40,
+            "mean": 0.17807500000799337,
+            "p50": 0.1297999997404986,
+            "p95": 0.40069999977276893,
+            "p99": 0.8315999994010781,
+            "max": 0.8315999994010781
+          },
+          "scheduling_lateness_ms": {
+            "count": 40,
+            "mean": 0.5260024928247731,
+            "p50": 0.49929999659070745,
+            "p95": 0.7384999908026657,
+            "p99": 1.5188999950623838,
+            "max": 1.5188999950623838
+          },
+          "pipe_payload_bytes": 76440
+        }
+      ],
+      "manager_cpu_seconds": 0.0,
+      "total_cpu_seconds": 0.0,
+      "cpu_percent_one_core": 0.0
+    }
+  ]
+}

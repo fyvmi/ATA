@@ -1,0 +1,206 @@
+{
+  "metadata": {
+    "mode": "pickle_pipe",
+    "python": "3.12.12 (main, Oct 10 2025, 12:42:57)  [GCC UCRT 15.2.0 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "machine": "AMD64",
+    "logical_cpus": 12,
+    "start_method": "spawn",
+    "pickle_default_protocol": 4,
+    "gc_enabled": true,
+    "options": {
+      "targets": 1,
+      "seconds": 2.0,
+      "warmup": 1.0,
+      "repeats": 1,
+      "producer_hz": 20,
+      "scenario": "multi",
+      "protocol": 4,
+      "slow_consumer": "none",
+      "slow_ms": 0,
+      "output": "results_final\\pc_c0.json"
+    },
+    "sample_pickle_bytes": 637,
+    "profiles": [
+      [
+        "ataserver",
+        100.0,
+        2
+      ],
+      [
+        "cv",
+        20.0,
+        4
+      ],
+      [
+        "hsa",
+        20.0,
+        1
+      ]
+    ]
+  },
+  "runs": [
+    {
+      "workers": [
+        {
+          "role": "ataserver",
+          "cpu_seconds": 0.0,
+          "ticks": 199,
+          "empty_ticks": 0,
+          "repeated_version_ticks": 159,
+          "new_versions_observed": 40,
+          "missed_slots": 1,
+          "manager_full_reads": 0,
+          "pipe_packets_received": 40,
+          "data_age_ms": {
+            "count": 199,
+            "mean": 30.032635175819305,
+            "p50": 29.985299999680137,
+            "p95": 50.27539999991859,
+            "p99": 50.518700000793615,
+            "max": 50.70669999986421
+          },
+          "first_observation_delay_ms": {
+            "count": 40,
+            "mean": 10.159644999953343,
+            "p50": 9.865099999842641,
+            "p95": 10.214299999461218,
+            "p99": 22.472900000138907,
+            "max": 22.472900000138907
+          },
+          "read_cost_ms": {
+            "count": 199,
+            "mean": 0.011725628144119751,
+            "p50": 0.009800000043469481,
+            "p95": 0.017499999557912815,
+            "p99": 0.14869999995426042,
+            "max": 0.15729999995528487
+          },
+          "scheduling_lateness_ms": {
+            "count": 199,
+            "mean": 0.5656723187986706,
+            "p50": 0.45789997693646,
+            "p95": 0.8983999550764565,
+            "p99": 4.682699946897628,
+            "max": 13.040599971645861
+          },
+          "checksum": 30185.66000000001
+        },
+        {
+          "role": "cv",
+          "cpu_seconds": 0.0,
+          "ticks": 40,
+          "empty_ticks": 0,
+          "repeated_version_ticks": 0,
+          "new_versions_observed": 40,
+          "missed_slots": 0,
+          "manager_full_reads": 0,
+          "pipe_packets_received": 40,
+          "data_age_ms": {
+            "count": 40,
+            "mean": 49.956724999947255,
+            "p50": 49.9363999997513,
+            "p95": 50.53270000007615,
+            "p99": 50.769499999660184,
+            "max": 50.769499999660184
+          },
+          "first_observation_delay_ms": {
+            "count": 40,
+            "mean": 49.956724999947255,
+            "p50": 49.9363999997513,
+            "p95": 50.53270000007615,
+            "p99": 50.769499999660184,
+            "max": 50.769499999660184
+          },
+          "read_cost_ms": {
+            "count": 40,
+            "mean": 0.009554999951433274,
+            "p50": 0.009700000191514846,
+            "p95": 0.015499999790336005,
+            "p99": 0.017699999261822086,
+            "max": 0.017699999261822086
+          },
+          "scheduling_lateness_ms": {
+            "count": 40,
+            "mean": 0.5529324934741453,
+            "p50": 0.49309999576507835,
+            "p95": 1.0059999967779731,
+            "p99": 1.1974999906669836,
+            "max": 1.1974999906669836
+          },
+          "checksum": 5976.12
+        },
+        {
+          "role": "hsa",
+          "cpu_seconds": 0.0,
+          "ticks": 40,
+          "empty_ticks": 0,
+          "repeated_version_ticks": 1,
+          "new_versions_observed": 39,
+          "missed_slots": 0,
+          "manager_full_reads": 0,
+          "pipe_packets_received": 40,
+          "data_age_ms": {
+            "count": 40,
+            "mean": 47.47823499997139,
+            "p50": 49.8888000001898,
+            "p95": 50.603399999999965,
+            "p99": 50.75770000075863,
+            "max": 50.75770000075863
+          },
+          "first_observation_delay_ms": {
+            "count": 39,
+            "mean": 47.39414615379736,
+            "p50": 49.8888000001898,
+            "p95": 50.603399999999965,
+            "p99": 50.684399999227026,
+            "max": 50.684399999227026
+          },
+          "read_cost_ms": {
+            "count": 40,
+            "mean": 0.013287500041769817,
+            "p50": 0.00960000033956021,
+            "p95": 0.014199999895936344,
+            "p99": 0.17239999942830764,
+            "max": 0.17239999942830764
+          },
+          "scheduling_lateness_ms": {
+            "count": 40,
+            "mean": 0.5716049934335388,
+            "p50": 0.5065999966973322,
+            "p95": 1.0945999956675223,
+            "p99": 1.212199996189156,
+            "max": 1.212199996189156
+          },
+          "checksum": 5976.13
+        },
+        {
+          "role": "producer",
+          "cpu_seconds": 0.0,
+          "updates": 40,
+          "missed_slots": 0,
+          "publish_cost_ms": {
+            "count": 40,
+            "mean": 0.2126874999703432,
+            "p50": 0.1674999994065729,
+            "p95": 0.45899999986431794,
+            "p99": 0.6142000002000714,
+            "max": 0.6142000002000714
+          },
+          "scheduling_lateness_ms": {
+            "count": 40,
+            "mean": 0.5700399933857625,
+            "p50": 0.4931999937980436,
+            "p95": 0.9861999942586408,
+            "p99": 1.1363999901732313,
+            "max": 1.1363999901732313
+          },
+          "pipe_payload_bytes": 76440
+        }
+      ],
+      "manager_cpu_seconds": 0.0,
+      "total_cpu_seconds": 0.0,
+      "cpu_percent_one_core": 0.0
+    }
+  ]
+}

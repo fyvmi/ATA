@@ -1,0 +1,277 @@
+{
+  "metadata": {
+    "method": "cstruct_lock",
+    "scenario": "multi",
+    "targets": 10,
+    "repeat": 1,
+    "wait_policy": "none: every read takes the latest available snapshot and never waits for a new version",
+    "pickle_used": false,
+    "protocol_option": 4,
+    "protocol_applicable": false,
+    "lock": "multiprocessing.Lock with timeout",
+    "lock_timeout_seconds": 0.2,
+    "verify": false,
+    "test_run": true,
+    "warmup_seconds": 0.5,
+    "measure_seconds": 3.0,
+    "producer_hz": 20.0,
+    "profiles": [
+      [
+        "ataserver",
+        100.0,
+        2
+      ],
+      [
+        "cv",
+        20.0,
+        4
+      ],
+      [
+        "hsa",
+        20.0,
+        1
+      ]
+    ],
+    "python": "3.12.12 (main, Oct 10 2025, 12:42:57)  [GCC UCRT 15.2.0 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "machine": "AMD64",
+    "logical_cpus": 12,
+    "start_method": "spawn",
+    "struct_layout": {
+      "alignment": "natural (no _pack_), c_double values",
+      "max_targets": 30,
+      "sizeof_Snapshot": 11072,
+      "sizeof_Header": 32,
+      "sizeof_Target": 368,
+      "offsets_Snapshot": {
+        "header": 0,
+        "targets": 32
+      },
+      "offsets_Header": {
+        "schema_version": 0,
+        "sequence": 8,
+        "target_count": 16,
+        "published_time": 24
+      },
+      "offsets_Target": {
+        "target_id": 0,
+        "konum": 8,
+        "konum_cov": 32,
+        "airspeed": 104,
+        "wind": 128,
+        "groundspeed": 152,
+        "groundspeed_cov": 176,
+        "ivme": 248,
+        "ivme_cov": 272,
+        "heading": 344,
+        "course": 352,
+        "bank": 360
+      }
+    },
+    "options": {
+      "scenario": "multi",
+      "warmup": 0.5,
+      "seconds": 3.0,
+      "targets": 10,
+      "lock_timeout": 0.2,
+      "verify": false,
+      "slow_consumer": "none",
+      "slow_ms": 0,
+      "consumer_offset_ms": 0,
+      "stop_consumer": "none",
+      "stop_writer": true,
+      "stall_after": 1.0,
+      "repeats": 1,
+      "protocol": 4,
+      "output": "results_final\\test_stop_writer.json"
+    }
+  },
+  "runs": [
+    {
+      "workers": [
+        {
+          "name": "ataserver",
+          "hz": 100.0,
+          "ticks": 111,
+          "missed": 207,
+          "cpu_seconds": 0.0,
+          "lock_timeouts": 10,
+          "lock_wait_ms": {
+            "count": 111,
+            "mean": 19.00448378373685,
+            "p50": 0.005499999133462552,
+            "p95": 210.6322999998156,
+            "p99": 214.36309999990044,
+            "max": 214.7103999996034
+          },
+          "stalled": false,
+          "empty_ticks": 0,
+          "repeated_version_ticks": 91,
+          "new_versions_observed": 20,
+          "verify_errors": 0,
+          "first_verify_problem": null,
+          "error_state": "lock timeout",
+          "data_age_ms": {
+            "count": 111,
+            "mean": 140.04886306311408,
+            "p50": 30.078200000389188,
+            "p95": 1151.7430000003515,
+            "p99": 2010.554299999967,
+            "max": 2228.6314000002676
+          },
+          "first_observation_delay_ms": {
+            "count": 20,
+            "mean": 9.333035000099699,
+            "p50": 9.967599999981758,
+            "p95": 10.247000000163098,
+            "p99": 10.26830000046175,
+            "max": 10.26830000046175
+          },
+          "read_cost_ms": {
+            "count": 111,
+            "mean": 19.029949549574436,
+            "p50": 0.03240000023652101,
+            "p95": 210.64399999977468,
+            "p99": 214.36779999930877,
+            "max": 214.71529999962513
+          },
+          "checksum": 16184.660000000018
+        },
+        {
+          "name": "cv",
+          "hz": 20.0,
+          "ticks": 29,
+          "missed": 32,
+          "cpu_seconds": 0.0,
+          "lock_timeouts": 8,
+          "lock_wait_ms": {
+            "count": 29,
+            "mean": 57.33971724146551,
+            "p50": 0.05990000045130728,
+            "p95": 208.8658000002397,
+            "p99": 208.872700000029,
+            "max": 208.872700000029
+          },
+          "stalled": false,
+          "empty_ticks": 0,
+          "repeated_version_ticks": 10,
+          "new_versions_observed": 19,
+          "verify_errors": 0,
+          "first_verify_problem": null,
+          "error_state": "lock timeout",
+          "data_age_ms": {
+            "count": 29,
+            "mean": 358.9536413793557,
+            "p50": 50.04460000054678,
+            "p95": 1808.6381000002802,
+            "p99": 2056.5827999998874,
+            "max": 2056.5827999998874
+          },
+          "first_observation_delay_ms": {
+            "count": 19,
+            "mean": 44.67347368426999,
+            "p50": 49.835499999971944,
+            "p95": 50.917600000502716,
+            "p99": 50.917600000502716,
+            "max": 50.917600000502716
+          },
+          "read_cost_ms": {
+            "count": 29,
+            "mean": 57.35978965533612,
+            "p50": 0.09610000051907264,
+            "p95": 208.8692000006631,
+            "p99": 208.87620000030438,
+            "max": 208.87620000030438
+          },
+          "checksum": 3844.69
+        },
+        {
+          "name": "hsa",
+          "hz": 20.0,
+          "ticks": 29,
+          "missed": 32,
+          "cpu_seconds": 0.0,
+          "lock_timeouts": 8,
+          "lock_wait_ms": {
+            "count": 29,
+            "mean": 57.33000000004565,
+            "p50": 0.02930000027845381,
+            "p95": 208.85590000034426,
+            "p99": 208.86820000032458,
+            "max": 208.86820000032458
+          },
+          "stalled": false,
+          "empty_ticks": 0,
+          "repeated_version_ticks": 10,
+          "new_versions_observed": 19,
+          "verify_errors": 0,
+          "first_verify_problem": null,
+          "error_state": "lock timeout",
+          "data_age_ms": {
+            "count": 29,
+            "mean": 358.932720689593,
+            "p50": 50.01100000026781,
+            "p95": 1808.6382999999842,
+            "p99": 2056.5827000000354,
+            "max": 2056.5827000000354
+          },
+          "first_observation_delay_ms": {
+            "count": 19,
+            "mean": 44.586278947319535,
+            "p50": 49.703100000442646,
+            "p95": 50.69610000009561,
+            "p99": 50.69610000009561,
+            "max": 50.69610000009561
+          },
+          "read_cost_ms": {
+            "count": 29,
+            "mean": 57.35107241378438,
+            "p50": 0.0610999995842576,
+            "p95": 208.85900000030233,
+            "p99": 208.87339999990218,
+            "max": 208.87339999990218
+          },
+          "checksum": 3945.7
+        },
+        {
+          "name": "producer",
+          "hz": 20.0,
+          "ticks": 21,
+          "missed": 0,
+          "cpu_seconds": 0.0,
+          "lock_timeouts": 0,
+          "lock_wait_ms": {
+            "count": 21,
+            "mean": 0.029414285736926275,
+            "p50": 0.014100000043981709,
+            "p95": 0.1191000001199427,
+            "p99": 0.12040000001434237,
+            "max": 0.12040000001434237
+          },
+          "stalled": true,
+          "updates": 20,
+          "publish_cost_ms": {
+            "count": 20,
+            "mean": 0.14689000004182162,
+            "p50": 0.11520000043674372,
+            "p95": 0.32250000003841706,
+            "p99": 0.3259999994043028,
+            "max": 0.3259999994043028
+          }
+        }
+      ],
+      "terminated_workers": [
+        "producer"
+      ],
+      "worker_exit_codes": {
+        "producer": -15,
+        "ataserver": 0,
+        "cv": 0,
+        "hsa": 0
+      },
+      "valid": true,
+      "total_cpu_seconds": 0.0,
+      "cpu_percent_one_core": 0.0
+    }
+  ]
+}
